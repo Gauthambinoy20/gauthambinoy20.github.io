@@ -35,3 +35,8 @@ out/
 # Dependencies lock files (optional, only if not tracking)
 # package-lock.json
 # yarn.lock
+
+# Local-only working docs (never pushed)
+ROADMAP.md
+JOURNAL.md
+TECHNICAL_REPORT.md
