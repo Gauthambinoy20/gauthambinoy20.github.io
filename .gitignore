@@ -40,3 +40,22 @@ out/
 ROADMAP.md
 JOURNAL.md
 TECHNICAL_REPORT.md
+
+# Archive safety: never commit secrets or dependency folders
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*credentials*
+*accessKeys*.csv
+rootkey*.csv
+*.kdbx
+*token*.txt
+.venv/
+venv/
+__pycache__/
