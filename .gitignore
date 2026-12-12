@@ -35,3 +35,23 @@ out/
 # Dependencies lock files (optional, only if not tracking)
 # package-lock.json
 # yarn.lock
+
+# Secrets, credentials and build output (archive prep)
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*credentials*
+*accessKeys*.csv
+rootkey*.csv
+*.kdbx
+*token*.txt
+.venv/
+venv/
+__pycache__/
+.gradle/
